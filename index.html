@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Convidados</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciador de Convidados</h1>
+
+        <!-- Form de Cadastro -->
+        <form id="form-convidado" class="card">
+            <h2>Cadastrar Convidado</h2>
+            
+            <div class="campo">
+                <label for="nome">Nome do Convidado:</label>
+                <input type="text" id="nome" placeholder="Digite o nome completo" required>
+            </div>
+
+            <button type="submit" class="btn-principal">Adicionar Convidado</button>
+        </form>
+
+        <!-- Ações do Sistema -->
+        <div class="card acoes-card">
+            <h2>Ações</h2>
+            <div class="grupo-botoes">
+                <button type="button" id="btn-exibir" class="btn-secundario">Convidados</button>
+                <button type="button" id="btn-remover" class="btn-perigo">Remover Convidado</button>
+            </div>
+        </div>
+
+        <!-- Lista Ordenada de Convidados -->
+        <div id="painel-lista" class="card oculto">
+            <h2>Lista de Convidados (<span id="qtd-convidados">0</span>/10)</h2>
+            <ol id="lista-ordenada">
+                <!-- Nomes renderizados via JavaScript -->
+            </ol>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
